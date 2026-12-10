@@ -1,26 +1,26 @@
 class Ephemr < Formula
   desc "Publish ephemeral static sites from the command line"
   homepage "https://ephemr.io"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/veturu/homebrew-ephemr/releases/download/v0.2.0/ephemr-darwin-arm64"
-      sha256 "c314f32a8aaf5332c594e27fd1474261c3656eee88c0074521cd261ba605aaa2"
+      url "https://github.com/veturu/homebrew-ephemr/releases/download/v0.2.1/ephemr-darwin-arm64"
+      sha256 "becce24a30459bf2e418f5d05fe3ffdd4a9003253aba31f08b521a6cab5a0990"
     else
-      url "https://github.com/veturu/homebrew-ephemr/releases/download/v0.2.0/ephemr-darwin-amd64"
-      sha256 "3425da83e067b5d164f97a8bb08e9c51c1919cdeb39f7b147784ecfad7e96e9e"
+      url "https://github.com/veturu/homebrew-ephemr/releases/download/v0.2.1/ephemr-darwin-amd64"
+      sha256 "5eb53c369eebb527074c61b600a1b3dc1bdae785ed1c0e45073f4ab94c85124e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/veturu/homebrew-ephemr/releases/download/v0.2.0/ephemr-linux-arm64"
-      sha256 "e9a649d98dd74b99301e074ecb781f4cdf3987c0be785c61d19bbf1f72772044"
+      url "https://github.com/veturu/homebrew-ephemr/releases/download/v0.2.1/ephemr-linux-arm64"
+      sha256 "8c2f4bfa366db72c619291bb772693d5bac907573ee7bb998a0fc3de85318801"
     else
-      url "https://github.com/veturu/homebrew-ephemr/releases/download/v0.2.0/ephemr-linux-amd64"
-      sha256 "f795a876efe0663167ccb43ab7bcf7fa62a7a3c385977d6b9afa7b17993221f0"
+      url "https://github.com/veturu/homebrew-ephemr/releases/download/v0.2.1/ephemr-linux-amd64"
+      sha256 "3d1593393be68e33cb66a6044a9e8c7f15414e2a9f12a3c43d140eb6a68938d2"
     end
   end
 
